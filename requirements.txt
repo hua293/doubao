@@ -1,14 +1,8 @@
-# 核心 Web 框架
 streamlit>=1.30.0
-
-# 摄像头 + 图像处理
 opencv-python>=4.8.0
 pillow>=10.0.0
-
-# 网络请求
 requests>=2.31.0
-
-# 基础工具（Python 自带，但写上更安全）
-base64
-io
-threading
+rich==14.3.3
+pygments==2.19.2
+markdown-it-py==4.0.0
+mdurl==0.1.2
