@@ -1,5 +1,5 @@
 streamlit>=1.30.0
-opencv-python>=4.8.0
+opencv-python-headless>=4.8.0
 pillow>=10.0.0
 requests>=2.31.0
 rich==14.3.3
